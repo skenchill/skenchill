@@ -7,6 +7,7 @@ I am actively developing my expertise in:
 - **Bioinformatics & Immunology**
 - **Python and R for data analysis**
 - **Machine learning for biological systems**
+- **AMR and Drug design**
 - **Cytokine profiling and infectious disease research**
 - **Statistical modelling and scientific visualization**
 
